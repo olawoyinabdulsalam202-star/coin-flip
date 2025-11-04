@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coin Toss Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🪙 Coin Toss Game</h1>
+
+    <div class="choices">
+      <label>
+        <input type="radio" name="choice" value="HEADS" checked>
+        <span>Heads</span>
+      </label>
+      <label>
+        <input type="radio" name="choice" value="TAILS">
+        <span>Tails</span>
+      </label>
+    </div>
+
+    <div class="coin" id="coin">
+      <div class="heads">HEADS</div>
+      <div class="tails">TAILS</div>
+    </div>
+
+    <button id="flipButton">Flip Coin</button>
+
+    <p id="resultText">Make your choice and flip the coin!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
